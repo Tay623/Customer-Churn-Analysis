@@ -1,5 +1,8 @@
 
 # Customer Churn Analysis
+### Telecommunications Customer Retention | Data Analytics Portfolio Project
+
+**Tools:** Google Sheets | Tableau Public | Google Docs
 
 ## Project Overview
 This project analyzes customer churn across 7,043 telecommunications customers to identify patterns associated with customer attrition and develop data-driven customer retention strategies.
@@ -63,16 +66,33 @@ Additional findings:
 
 ## Interactive Tableau Dashboard
 [View Tableau Dashboard](https://public.tableau.com/views/CustomerChurnAnalysisDashboard_17971310427870/CustomerChurnAnalysisDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+### Dashboard Preview
+
+![Customer Churn Tableau Dashboard](dashboards/Tableau_Dashboard.png)
+
+[View all dashboard visualizations](dashboards/)
 
 The dashboard includes four KPIs and five visualizations exploring churn by tenure, contract type, payment method, internet service, and monthly charges.
 
 ## Project Deliverables
-- Cleaned customer dataset
-- Google Sheets analysis
-- Google Sheets dashboard
-- Interactive Tableau dashboard
-- Business insights and recommendations
-- Comprehensive project case study
+
+| Deliverable | Description |
+|---|---|
+| [Raw Dataset](data/Telco_Customer_Churn_Raw.csv) | Original customer churn data |
+| [Cleaned Dataset](data/Telco_Customer_Churn_Cleaned.csv) | Validated and prepared customer data |
+| [Analysis Workbook](analysis/Customer_Churn_Analysis.xlsx) | Data cleaning, calculations, and exploratory analysis |
+| [Dashboard Visualizations](dashboards/) | Google Sheets and Tableau dashboards |
+| [Project Case Study (PDF)](documentation/Customer_Churn_Portfolio.pdf) | Complete methodology, findings, and business recommendations |
+| [Project Case Study (Word)](documentation/Customer_Churn_Portfolio.docx) | Editable project documentation |
+
+## Dataset Source
+
+- **Dataset:** Telco Customer Churn
+- **Industry:** Telecommunications
+- **Total Records:** 7,043
+- **Target Variable:** Churn (Yes/No)
+- **Purpose:** Educational and data analytics portfolio project
+- **Source:** [Telco Customer Churn – Kaggle](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
 
 ## Conclusion
 This project demonstrates the ability to transform raw customer data into actionable business insights through data cleaning, exploratory analysis, visualization, and business recommendations.
